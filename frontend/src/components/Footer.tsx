@@ -66,7 +66,7 @@ export function Footer() {
 
 							<li>
 								<a
-									href="mailto:me@jonaylor.com"
+									href="mailto:pennysite@jnay.me"
 									target="_blank"
 									rel="noopener noreferrer"
 									className="hover:text-ink-900 transition-colors"
